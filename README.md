@@ -4,7 +4,7 @@ A B2B Inventory Management System for chemical and medical supply operations. Se
 
 ## Live Demo
 
-> **Vercel URL:** _https://your-vercel-deployment.vercel.app_
+> **Vercel URL:** [_https://your-vercel-deployment.vercel.app_](https://inventory-order-system-rho.vercel.app/)
 
 ## Test Credentials
 
